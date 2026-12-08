@@ -6,7 +6,7 @@ public class Student {
     private double gpa;
     private int credits;
 
-    public Student(String name, int id, String major, double gpa, int credits) {
+    public Student(String name, int id, String major) {
         setName(name);
         setId(id);
         setMajor(major);
@@ -76,10 +76,10 @@ public class Student {
         setCredits(credits + c);
     }
     public void updateGPA(double newGPA) {
-        setGPA(newGPA);
+        setGpa(newGPA);
     }
 
-    public boolean inHonors() {
+    public boolean isHonors() {
         return gpa >= 3.5;
     }
 
